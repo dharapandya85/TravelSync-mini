@@ -11,7 +11,6 @@ export function SuggestionCard({
   suggestion,
   onOpen,
 }: SuggestionCardProps) {
-
   return (
     <Card
       className="
@@ -30,7 +29,6 @@ export function SuggestionCard({
       "
       onClick={onOpen}
     >
-
       <div className="relative h-64 w-full overflow-hidden">
 
         {/* IMAGE */}
@@ -63,38 +61,17 @@ export function SuggestionCard({
 
         {/* CONTENT */}
         <div className="absolute bottom-0 left-0 p-4">
-<<<<<<< HEAD
           <Typography variant="h3" className="text-white font-bold mb-0">
             {suggestion.title}
           </Typography>
+
           <Typography variant="small" className="text-white/90">
             {suggestion.country}
           </Typography>
-=======
-
-          <h3
-            className="
-              text-2xl
-              font-bold
-              text-white
-            "
-          >
-            {suggestion.title}
-          </h3>
-
-          <p className="text-sm text-white/90">
-            {suggestion.country}
-          </p>
-
->>>>>>> edf8cfb (Final TravelSync production update)
         </div>
 
         {/* BADGE */}
         {suggestion.aiRecommended && (
-<<<<<<< HEAD
-           <Badge variant="glass" className="absolute top-3 right-3">AI Recommended</Badge>
-=======
-
           <Badge
             variant="secondary"
             className="
@@ -108,12 +85,8 @@ export function SuggestionCard({
           >
             AI Recommended
           </Badge>
-
->>>>>>> edf8cfb (Final TravelSync production update)
         )}
-
       </div>
-
     </Card>
   );
 }
