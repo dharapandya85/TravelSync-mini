@@ -2,7 +2,214 @@
 
 import {
   User,
+  Sparkles,'use client';
+
+import {
+  User,
   Sparkles,
+  Bell,
+  Palette,
+} from 'lucide-react';
+
+import { Switch } from '@/components/ui/switch';
+import { Card, CardContent } from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { Button } from '@/components/ui/button';
+
+export default function SettingsPage() {
+  return (
+    <div className="space-y-8 p-6">
+
+      {/* Header */}
+      <div>
+        <h1 className="text-5xl font-bold tracking-tight">
+          Settings
+        </h1>
+
+        <p className="mt-2 text-lg text-zinc-400">
+          Manage your workspace and preferences.
+        </p>
+      </div>
+
+      {/* Stats */}
+      <div className="grid gap-4 md:grid-cols-4">
+
+        <Card className="premium-card rounded-3xl border border-white/10">
+          <CardContent className="p-6">
+            <p className="text-sm text-zinc-400">
+              Trips Created
+            </p>
+
+            <h2 className="mt-2 text-3xl font-bold">
+              12
+            </h2>
+          </CardContent>
+        </Card>
+
+        <Card className="premium-card rounded-3xl border border-white/10">
+          <CardContent className="p-6">
+            <p className="text-sm text-zinc-400">
+              Countries
+            </p>
+
+            <h2 className="mt-2 text-3xl font-bold">
+              5
+            </h2>
+          </CardContent>
+        </Card>
+
+        <Card className="premium-card rounded-3xl border border-white/10">
+          <CardContent className="p-6">
+            <p className="text-sm text-zinc-400">
+              AI Plans
+            </p>
+
+            <h2 className="mt-2 text-3xl font-bold">
+              28
+            </h2>
+          </CardContent>
+        </Card>
+
+        <Card className="premium-card rounded-3xl border border-white/10">
+          <CardContent className="p-6">
+            <p className="text-sm text-zinc-400">
+              Budget Saved
+            </p>
+
+            <h2 className="mt-2 text-3xl font-bold">
+              ₹18k
+            </h2>
+          </CardContent>
+        </Card>
+
+      </div>
+
+      {/* Main Grid */}
+      <div className="grid gap-6 lg:grid-cols-2">
+
+        {/* Profile */}
+        <Card className="premium-card rounded-3xl border border-white/10">
+
+          <CardContent className="p-6">
+
+            <div className="mb-6 flex items-center gap-3">
+
+              <div className="rounded-2xl bg-violet-500/10 p-2">
+                <User className="h-6 w-6 text-violet-400" />
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold">
+                  Profile Settings
+                </h2>
+
+                <p className="text-sm text-zinc-400">
+                  Manage your personal information.
+                </p>
+              </div>
+
+            </div>
+
+            <div className="space-y-4">
+
+              <div>
+                <label className="mb-2 block text-sm text-zinc-400">
+                  Display Name
+                </label>
+
+                <Input
+                  defaultValue="ankit modanwal"
+                  className="
+                    h-12 rounded-2xl
+                    border-white/10
+                    bg-white/[0.03]
+                  "
+                />
+              </div>
+
+              <div>
+                <label className="mb-2 block text-sm text-zinc-400">
+                  Email
+                </label>
+
+                <Input
+                  defaultValue="ankit001@gmail.com"
+                  className="
+                    h-12 rounded-2xl
+                    border-white/10
+                    bg-white/[0.03]
+                  "
+                />
+              </div>
+
+              <Button
+                className="
+                  h-12 rounded-2xl
+                  bg-violet-500
+                  hover:bg-violet-600
+                "
+              >
+                Save Changes
+              </Button>
+
+            </div>
+
+          </CardContent>
+
+        </Card>
+
+        {/* AI Tools */}
+        <Card className="premium-card rounded-3xl border border-white/10">
+
+          <CardContent className="p-6">
+
+            <div className="mb-6 flex items-center gap-3">
+
+              <div className="rounded-2xl bg-cyan-500/10 p-2">
+                <Sparkles className="h-6 w-6 text-cyan-400" />
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold">
+                  AI Travel Tools
+                </h2>
+
+                <p className="text-sm text-zinc-400">
+                  Customize your AI-powered experience.
+                </p>
+              </div>
+
+            </div>
+
+            <div className="space-y-4">
+
+              <div className="flex items-center justify-between rounded-2xl border border-white/5 bg-white/[0.03] p-4">
+
+                <div>
+                  <h3 className="font-medium">
+                    Smart Trip Suggestions
+                  </h3>
+
+                  <p className="mt-1 text-sm text-zinc-400">
+                    AI automatically recommends destinations.
+                  </p>
+                </div>
+
+                <Switch defaultChecked />
+
+              </div>
+
+            </div>
+
+          </CardContent>
+
+        </Card>
+
+      </div>
+
+    </div>
+  );
+}
   Bell,
   Palette,
 } from 'lucide-react';
